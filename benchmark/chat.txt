@@ -1,0 +1,22 @@
+# Casual messages in the 21 major languages, written by Claude for this project. A test set: never used for training or tuning.
+en: gonna be late sorry | u ok? | lol no way | can't talk rn | what are you up to tonight | that was so good haha | wanna grab lunch | just got home
+fr: t'es où | j'arrive dans 5 min | trop drôle ptdr | tu fais quoi ce soir | je suis crevé | on se voit demain ? | c'est pas grave
+es: dónde estás | ya voy llegando | qué haces hoy | no me digas jajaja | estoy muy cansado | nos vemos luego | quieres salir esta noche
+pt: onde você tá | já tô chegando | kkkk muito bom | que horas você vem | tô com fome | não acredito | vamos sair hoje à noite
+id: lagi di mana | aku otw ya | wkwk lucu banget | udah makan belum | nanti malam jadi nggak | capek banget hari ini | gak apa-apa kok
+de: wo bist du gerade | bin gleich da | haha wie geil | hast du heute zeit | ich hab hunger | kein problem | was geht heute abend
+it: dove sei | sto arrivando | ahah che ridere | che fai stasera | ho una fame | non ci credo | ci vediamo dopo
+nl: waar ben je nou | ik kom eraan | haha echt grappig | wat doe je vanavond | ik heb honger | geen probleem joh | zie je straks
+tr: neredesin | geliyorum birazdan | çok komik ya | bu akşam ne yapıyorsun | çok acıktım | inanmıyorum | sonra konuşuruz
+vi: bạn đang ở đâu | mình sắp tới rồi | buồn cười quá | tối nay làm gì | đói bụng quá | không sao đâu | mai gặp nhé
+tl: nasaan ka na | papunta na ako | nakakatawa naman | anong ginagawa mo | gutom na ako | hindi ako makapaniwala | kita tayo mamaya
+pl: gdzie jesteś | zaraz będę | haha dobre | co robisz wieczorem | jestem głodny | nie wierzę | nie ma sprawy
+sv: var är du | jag kommer snart | haha så kul | vad gör du ikväll | jag är hungrig | inga problem | vi hörs sen
+ro: unde ești | ajung imediat | haha ce tare | ce faci diseară | mi-e foame | nu-mi vine să cred | nicio problemă
+cs: kde jsi | už jdu | haha to je dobrý | co děláš večer | mám hlad | to snad ne | uvidíme se později
+hu: hol vagy | mindjárt ott vagyok | haha ez nagyon jó | mit csinálsz ma este | éhes vagyok | nem hiszem el | semmi baj
+fi: missä sä oot | tuun kohta | haha ihan paras | mitä teet illalla | mulla on nälkä | en usko | ei se mitään
+da: hvor er du henne | jeg kommer om lidt | haha hvor sjovt | hvad laver du i aften | jeg er sulten | det er fint nok | vi snakkes ved
+hr: gdje si | evo me za pet minuta | haha super | što radiš večeras | gladan sam | ne mogu vjerovati | nema problema
+lt: kur tu esi | tuoj būsiu | cha cha juokinga | ką veiki vakare | aš alkanas | negaliu patikėti | nieko tokio
+ca: on ets | ara vinc | jaja que bo | què fas aquesta nit | tinc gana | no m'ho puc creure | cap problema

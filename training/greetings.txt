@@ -1,0 +1,37 @@
+# Whole texts that are looked up directly. Each one goes to the language where it is most common.
+# Greetings that both versions already recognise without help are left out to save space.
+en: hi, hello, hey, lol
+es: hola, gracias
+fr: bonjour, merci
+de: danke
+it: ciao, grazie
+pt: olá, obrigado
+nl: dankjewel
+id: terima kasih
+tr: merhaba
+tl: kumusta, salamat
+sv: tack
+ro: mulțumesc
+cs: ahoj
+hu: szia
+fi: kiitos
+da: mange tak
+hr: hvala
+lt: laba diena
+ha: sannu, ina kwana
+yo: bawo ni
+ig: kedu
+sw: jambo, habari, habari yako, asante
+zu: sawubona
+xh: molo
+lg: webale
+wo: nanga def
+om: akkam
+ln: mbote
+ny: moni
+tn: dumela
+ak: medaase
+ee: akpe
+bm: i ni ce
+ay: kamisaki
+gn: aguyje

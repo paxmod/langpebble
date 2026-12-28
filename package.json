@@ -1,0 +1,45 @@
+{
+  "name": "langpebble",
+  "version": "0.1.0",
+  "description": "A 20 KB language detector for 43 languages, including 22 under-served ones, with an optional 100 KB version. Offline, no dependencies.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./large": {
+      "types": "./index.d.ts",
+      "default": "./large.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "large.js",
+    "index.d.ts",
+    "CREDITS.md",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "language",
+    "detection",
+    "langid",
+    "tiny",
+    "offline",
+    "african-languages",
+    "low-resource"
+  ],
+  "license": "Apache-2.0",
+  "author": "paxmod (https://www.paxmod.com)",
+  "homepage": "https://github.com/paxmod/langpebble#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paxmod/langpebble.git"
+  }
+}

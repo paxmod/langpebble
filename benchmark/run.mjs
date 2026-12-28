@@ -1,0 +1,16 @@
+import fs from 'fs';import {createRequire} from 'module';import {pathToFileURL as U} from 'url';
+// usage: node run.mjs <items|casual|langpebble|franc|tinyld|eld|cld3|lande> <dir with rivals in node_modules> <data dir> <out dir> [module]
+const [,,t,base,data,out,mod='../index.js']=process.argv,B=out+'/',r=createRequire(base+'/x.js'),imp=p=>import(U(base+'/node_modules/'+p).href);
+const ours=(await import(U(fs.realpathSync(mod)).href)).default,L=ours('a').map(x=>x[0]);
+if(t=='items'){const T=JSON.parse(fs.readFileSync(data+'/test.json')),n={},o=[];for(const x of T){if(x[1].includes('acc'))continue;const k=x[0]+x[1];n[k]=(n[k]||0)+1;if(n[k]%5==0)o.push(x)}fs.writeFileSync(B+'items.json',JSON.stringify(o));fs.writeFileSync(B+'langs.json',JSON.stringify([...new Set(o.map(x=>x[0]))]));console.log('items',o.length);process.exit()}
+if(t=='casual'){const n={},F=JSON.parse(fs.readFileSync(data+'/test.json')).filter(x=>x[1]=='full'&&(n[x[0]]=(n[x[0]]||0)+1)%5==0),C=fs.readFileSync(new URL('chat.txt',import.meta.url),'utf8').split('\n').filter(x=>x&&x[0]!='#').flatMap(x=>{const[l,p]=x.split(/:(.*)/);return p.split('|').map(t=>[l,'chat',t.trim()])}),o=[...JSON.parse(fs.readFileSync(data+'/everyday.json')),...C,...F];fs.writeFileSync(B+'items.json',JSON.stringify(o));fs.writeFileSync(B+'langs.json',JSON.stringify([...new Set(F.map(x=>x[0]))]));console.log('casual items',o.length);process.exit()}
+const I=JSON.parse(fs.readFileSync(B+'items.json')),X=I.map(x=>x[2]);
+const M3={hau:'ha',yor:'yo',ibo:'ig',som:'so',swh:'sw',zul:'zu',xho:'xh',sna:'sn',kin:'rw',lug:'lg',wol:'wo',lin:'ln',nya:'ny',tsn:'tn',ewe:'ee',bam:'bm',plt:'mg',quy:'qu',quz:'qu',ayr:'ay',eng:'en',fra:'fr',spa:'es',por:'pt',ind:'id',deu:'de',ita:'it',nld:'nl',tur:'tr',vie:'vi',tgl:'tl',pol:'pl',swe:'sv',ron:'ro',ces:'cs',hun:'hu',fin:'fi',dan:'da',hrv:'hr',lit:'lt',cat:'ca'};
+const save=(sup,f,g)=>{const t0=performance.now();const open=X.map(f),ms=(performance.now()-t0)/X.length;fs.writeFileSync(B+t+'.json',JSON.stringify({sup,open,res:g?X.map(g):null,ms}))};
+const emp=f=>{const c={},n={};I.forEach((x,i)=>{if(x[1]!='full')return;n[x[0]]=(n[x[0]]||0)+1;if(n[x[0]]<=60&&f(x[2])==x[0])c[x[0]]=(c[x[0]]||0)+1});return L.filter(l=>c[l]>12)};
+if(t=='langpebble')save(L,x=>ours(x)[0]?.[0]);
+if(t=='franc'){const{franc}=await imp('franc/index.js'),only=Object.keys(M3);save(Object.values(M3).filter((x,i,a)=>a.indexOf(x)==i),x=>M3[franc(x,{minLength:1})],x=>M3[franc(x,{only,minLength:1})])}
+if(t=='tinyld'){const{detect,supportedLanguages:s}=await import(U(r.resolve('tinyld')).href);const m=new Set(s),sup=L.filter(l=>emp(x=>detect(x)).includes(l));save(sup,x=>detect(x),x=>detect(x,{only:sup}))}
+if(t=='eld'){const{eld}=await imp('eld/src/entries/dynamic.js');await eld.load('large');const f=x=>eld.detect(x).language,sup=emp(f);save(sup,f);const d=JSON.parse(fs.readFileSync(B+'eld.json'));eld.setLanguageSubset(sup);d.res=X.map(f);fs.writeFileSync(B+'eld.json',JSON.stringify(d))}
+if(t=='cld3'){const c=await r('cld3-asm').loadModule(),q=c.create(0,2000),f=x=>({fil:'tl'}[q.findLanguage(x).language]||q.findLanguage(x).language);save(emp(f),f)}
+if(t=='lande'){const l=(await imp('lande/dist/index.js').catch(()=>import(U(r.resolve('lande')).href))).default,m={...M3,cat:'ca'},f=x=>m[l(x)[0][0]],sup=emp(f);save(sup,f,x=>m[l(x).find(z=>sup.includes(m[z[0]]))?.[0]])}

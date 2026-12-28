@@ -1,0 +1,8 @@
+langpebble
+Copyright 2026 paxmod
+
+This product includes langpebble, developed by paxmod
+(https://github.com/paxmod/langpebble).
+
+The detector was trained on text from Google SMOL (CC BY 4.0) and
+Tatoeba (CC BY 2.0 FR). See CREDITS.md for links and details.

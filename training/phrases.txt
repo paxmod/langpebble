@@ -1,0 +1,44 @@
+# Common greetings and chat phrases, written by Claude for this project. Not checked by native speakers.
+ha: sannu, barka, ina kwana, ina wuni, yaya aiki, na gode, lafiya, lafiya lau, sai anjima, sai gobe, yaya kake, yaya kike, barka da safiya, barka da zuwa, don allah
+yo: bawo ni, e kaaro, e kaasan, e kaale, o dabo, e se, e se gan, se daadaa ni, jowo, beeni, rara, pele, ẹ káàárọ̀, ẹ ṣé, báwo ni, ó dàbọ̀
+ig: kedu, ndewo, daalu, imela, kedu ka ị mere, ụtụtụ ọma, ka ọ dị, biko, nnọọ, ọ dị mma, ka chi fo
+so: iska warran, subax wanaagsan, galab wanaagsan, habeen wanaagsan, mahadsanid, waan fiicanahay, nabad gelyo, haa, maya, fadlan, sidee tahay
+sw: habari, habari yako, jambo, hujambo, sijambo, mambo, poa, asante, asante sana, karibu, kwaheri, tafadhali, ndiyo, hapana, habari za asubuhi, usiku mwema, samahani, shikamoo, marahaba, nzuri
+zu: sawubona, sanibonani, unjani, ngiyaphila, ngiyabonga, yebo, hamba kahle, sala kahle, uxolo, ngiyacela, ninjani
+xh: molo, molweni, unjani, ndiphilile, enkosi, ewe, hayi, hamba kakuhle, sala kakuhle, uxolo, ndicela, enkosi kakhulu
+sn: mhoro, mhoroi, makadii, makadini, ndatenda, maita basa, hongu, kwete, mangwanani, masikati, manheru, chisarai, ndapota, ndiripo
+rw: muraho, mwaramutse, mwiriwe, amakuru, ni meza, murakoze, yego, oya, murabeho, urakoze, mbabarira, ijoro ryiza
+lg: oli otya, gyebale ko, wasuze otya, osiibye otya, webale, webale nnyo, weeraba, nedda, bulungi, ssebo, nnyabo
+wo: salaamaalekum, nanga def, na nga def, maa ngi fi, maa ngi fi rekk, jërëjëf, waaw, déedéet, ba beneen, jamm rekk, baal ma
+om: akkam, akkam jirta, akkam bulte, nagaa, galatoomi, galatoomaa, eyyee, lakki, nagaatti, baga nagaan dhufte
+ln: mbote, sango nini, malamu, natondi yo, melesi, kende malamu, ndenge nini, limbisa ngai
+ny: moni, muli bwanji, ndili bwino, zikomo, zikomo kwambiri, inde, ayi, pitani bwino, tsalani bwino, chonde, mwadzuka bwanji, pepani
+tn: dumela, dumelang, o kae, le kae, ke teng, ke a leboga, nnyaa, sala sentle, tsamaya sentle, tswee tswee, o tsogile jang
+ak: maakye, maaha, maadwo, ɛte sɛn, wo ho te sɛn, me ho yɛ, medaase, meda wo ase, aane, daabi, nante yie, akwaaba, mepa wo kyɛw
+ee: ŋdi, woezɔ, akpe, akpe kakaka, hede nyuie, aleke, meɖe kuku
+bm: i ni ce, i ni sɔgɔma, i ni tile, i ni wula, i ni su, i ka kɛnɛ, toro si tɛ, awɔ, k'an bɛn, aw ni ce
+mg: salama, manao ahoana, misaotra, misaotra betsaka, veloma, eny, tsia, azafady, inona ny vaovao, tonga soa
+qu: allillanchu, allianchu, imaynallan, sulpayki, añay, arí, manan, tupananchiskama, rimaykullayki, allinmi, napaykullayki
+ay: kamisaki, kamisasktasa, waliki, yuspajara, jisa, janiwa, jikisiñkama, aski urukipana, aski arumakipana
+gn: mba'éichapa, iporã, aguyje, heẽ, nahániri, jajoechapeve, mba'éichapa reime, maitei, jajotopáta
+en: hi, hello, hey, hey there, hi there, good morning, good night, good evening, thanks, thank you, thank you so much, bye, goodbye, see you later, see you, how are you, how are you doing, what's up, yes, yeah, please, sorry, lol, omg, okay, cool, nice, great, that's funny, i don't know, where are you, call me, i love you, this sucks, sounds good, on my way, no problem, brb, wyd, idk, lmao, haha, gotta go, gonna, wanna, dunno, ur, btw, ikr, you ok, i'm tired, nvm, what the hell, are you serious, ok thanks, ok cool, u there
+fr: bonjour, salut, coucou, merci, merci beaucoup, au revoir, bonsoir, bonne nuit, ça va, comment ça va, oui, s'il te plaît, s'il vous plaît, désolé, à bientôt, je t'aime, d'accord, mdr, à demain, t'inquiète, chuis, ouais, stp, bof, grave, c'est nul, ah bon, bisous
+es: hola, buenos días, buenas tardes, buenas noches, gracias, muchas gracias, adiós, hasta luego, cómo estás, como estas, qué tal, por favor, lo siento, te quiero, vale, de nada, hasta mañana, jaja, jajaja, qué pasa, oye, venga, claro, ok gracias, tío, besos
+pt: olá, oi, bom dia, boa tarde, boa noite, obrigado, obrigada, muito obrigado, tchau, tudo bem, como você está, como vai, sim, não, por favor, desculpa, até logo, eu te amo, beleza, valeu, de nada, kkkk, rsrs, você tá bem, tá bom, pois é, e aí, vc, blz, beijos
+id: halo, selamat pagi, selamat siang, selamat malam, terima kasih, apa kabar, baik, tidak, tolong, maaf, sampai jumpa, aku cinta kamu, sama-sama, hai, terima kasih banyak, gimana kabarnya, wkwkwk, nggak, gak, banget, udah, iya, lagi apa, makasih, oke
+de: hallo, guten morgen, guten tag, guten abend, gute nacht, danke, danke schön, vielen dank, tschüss, auf wiedersehen, wie geht es dir, wie geht's, nein, bitte, entschuldigung, ich liebe dich, moin, bis später, bis morgen, alles klar, wer bist du, was machst du, haha ok, na klar, echt jetzt, keine ahnung, was geht, jo, nee, hab dich lieb, ich bin müde
+it: ciao, buongiorno, buonasera, buonanotte, grazie, grazie mille, arrivederci, come stai, come va, sì, per favore, scusa, mi dispiace, ti amo, prego, va bene, a domani, ti voglio bene, ahahah, boh, dai, figurati, che palle, magari, tutto bene, baci
+nl: hallo, hoi, goedemorgen, goedemiddag, goedenavond, goedenacht, dank je, dankjewel, bedankt, doei, tot ziens, hoe gaat het, nee, alsjeblieft, ik hou van jou, ik hou van je, tot morgen, welterusten, haha oké, echt waar, geen idee, lekker, top, doe normaal, wat doe je, kusjes
+tr: merhaba, selam, günaydın, iyi akşamlar, iyi geceler, teşekkürler, teşekkür ederim, nasılsın, naber, evet, hayır, lütfen, özür dilerim, görüşürüz, hoşça kal, seni seviyorum, tamam, sağ ol, iyiyim, hahaha, tmm, kanka, yok ya, ne oldu, aynen, öptüm
+vi: xin chào, chào bạn, chào, cảm ơn, cảm ơn bạn, tạm biệt, bạn khỏe không, vâng, không, xin lỗi, làm ơn, chúc ngủ ngon, anh yêu em, em yêu anh, hẹn gặp lại, hihi, ừ, ok bạn, trời ơi, đi đâu đó, thôi
+tl: kumusta, kamusta, kumusta ka, magandang umaga, magandang hapon, magandang gabi, salamat, maraming salamat, paalam, oo, hindi, pasensya na, mahal kita, ingat, sige, mabuti naman, hahaha, ano ba, talaga, wala, oo nga, ayoko, kain na
+pl: cześć, hej, dzień dobry, dobry wieczór, dobranoc, dziękuję, dzięki, do widzenia, jak się masz, co słychać, tak, proszę, przepraszam, kocham cię, na razie, do zobaczenia, spoko, no co ty, siema, nie wiem, nara, buziaki
+sv: hej, hej hej, tjena, god morgon, god kväll, god natt, tack, tack så mycket, hej då, hur mår du, hur är läget, nej, snälla, förlåt, ursäkta, jag älskar dig, vi ses, varsågod, haha okej, vad kul, jag vet inte, puss, asså, precis
+ro: bună, salut, bună ziua, bună dimineața, bună seara, noapte bună, mulțumesc, mersi, la revedere, ce mai faci, te rog, scuze, îmi pare rău, te iubesc, ce faci, pe mâine, haha da, nu știu, păi, hai, super tare, pupici
+cs: ahoj, čau, dobrý den, dobré ráno, dobrý večer, dobrou noc, děkuji, díky, na shledanou, jak se máš, ano, prosím, promiň, miluji tě, jak se máte, měj se, jasně, nevím, dobrý, hele, tak jo, pusu
+hu: szia, sziasztok, helló, jó reggelt, jó napot, jó estét, jó éjszakát, köszönöm, köszi, viszlát, viszontlátásra, hogy vagy, igen, nem, kérem, bocsánat, szeretlek, mi újság, oké, nem tudom, persze, na mi van, puszi, jól vagyok
+fi: hei, moi, terve, moikka, hyvää huomenta, hyvää päivää, hyvää iltaa, hyvää yötä, kiitos, kiitos paljon, näkemiin, mitä kuuluu, kyllä, ole hyvä, anteeksi, minä rakastan sinua, nähdään, joo, joo joo, en tiedä, okei, no niin, mitä sä teet, hali
+da: hej, hej med dig, godmorgen, god dag, godaften, godnat, tak, mange tak, farvel, hvordan går det, hvordan har du det, nej, undskyld, jeg elsker dig, vi ses, selv tak, hvor er du, haha okay, det ved jeg ikke, fedt, nå, knus, helt sikkert
+hr: bok, dobro jutro, dobar dan, dobra večer, laku noć, hvala, hvala lijepa, doviđenja, kako si, molim, oprosti, volim te, vidimo se, što radiš, zdravo, ma da, ne znam, može, ajde, super, pusa
+lt: labas, labas rytas, laba diena, labas vakaras, labanakt, ačiū, viso gero, iki, kaip sekasi, taip, prašau, atsiprašau, aš tave myliu, kaip laikaisi, sveiki, iki pasimatymo, gerai, nežinau, aha, jo, nu ką, bučkis
+ca: hola, bon dia, bona tarda, bona nit, gràcies, moltes gràcies, adéu, fins aviat, com estàs, què tal, si us plau, ho sento, t'estimo, d'acord, de res, fins demà, no ho sé, vinga, ostres, d'acord doncs, petons, molt bé
