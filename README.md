@@ -1,14 +1,18 @@
-# langpebble
+# langpebble, by Paxmod
 
-langpebble is a 20 KB JavaScript file (15 KB gzipped) that detects 43 languages, including 22 that are often poorly served. It works offline, has no dependencies, and sends no text anywhere. A 100 KB version (77 KB gzipped) is more accurate.
+**Know what language a message is in, with 20 KB of JavaScript.** [Try the demo](https://paxmod.github.io/langpebble/)
+
+langpebble detects 43 languages, including 22 that are often poorly served. It works offline, has no dependencies, and sends no text anywhere. The main file is 20 KB (15 KB gzipped), and a 100 KB version (77 KB gzipped) is more accurate.
+
+It is made by [Paxmod](https://www.paxmod.com), the chat moderation API for safer communities.
 
 ```sh
-npm install github:paxmod/langpebble
+npm install @paxmod/langpebble
 ```
 
 ```js
-import detect from 'langpebble'              // 20 KB
-import detectLarge from 'langpebble/large'   // 100 KB, same functions
+import detect from '@paxmod/langpebble'              // 20 KB
+import detectLarge from '@paxmod/langpebble/large'   // 100 KB, same functions
 
 detect('Ina kwana, yaya aiki?')[0]           // ['ha', score]
 detect('Ina kwana', ['ha', 'yo', 'en'])      // choose only from these languages
@@ -75,8 +79,12 @@ On the chat test, `.sure` was true for 62% (small) and 85% (large) of messages. 
 
 ## Licence and attribution
 
-langpebble is made by [paxmod](https://www.paxmod.com) and released under the [Apache 2.0 licence](LICENSE). You can use, change and sell it, including in commercial products.
+langpebble is made by [Paxmod](https://www.paxmod.com) and released under the [Apache 2.0 licence](LICENSE). You can use, change and sell it, including in commercial products.
 
-**Attribution to paxmod is required.** If you distribute langpebble, or something built from it, keep the copyright line at the top of the code files and include the contents of the [NOTICE](NOTICE) file.
+**Attribution to Paxmod is required.** If you distribute langpebble, or something built from it, keep the copyright line at the top of the code files and include the contents of the [NOTICE](NOTICE) file.
 
 The training data came from Google SMOL and Tatoeba, which are credited in [CREDITS.md](CREDITS.md). The [training folder](training/README.md) contains the scripts that rebuild the detector.
+
+## About Paxmod
+
+[Paxmod](https://www.paxmod.com) checks chat messages for harassment, personal information and grooming risk before they reach other people. langpebble tells you which language a message is in. Paxmod tells you whether it belongs in your community. See the [docs](https://www.paxmod.com/docs) to add it to a game, forum or app.

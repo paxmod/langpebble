@@ -55,6 +55,6 @@ for (const [name, detect] of Object.entries({ small, large })) {
 }
 test('small stays under 20 KB', () => assert.ok(size('../index.js') < 20000));
 test('large stays under 100 KB', () => assert.ok(size('../large.js') < 100000));
-test('both files credit paxmod', () => {
-  for (const f of ['../index.js', '../large.js']) assert.match(readFileSync(new URL(f, import.meta.url), 'utf8'), /^\/\*! langpebble \(c\) 2026 paxmod, Apache-2\.0/);
+test('both files credit Paxmod', () => {
+  for (const f of ['../index.js', '../large.js']) assert.match(readFileSync(new URL(f, import.meta.url), 'utf8'), /^\/\*! langpebble \(c\) 2026 Paxmod, Apache-2\.0/);
 });

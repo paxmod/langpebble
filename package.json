@@ -1,7 +1,7 @@
 {
-  "name": "langpebble",
+  "name": "@paxmod/langpebble",
   "version": "0.1.0",
-  "description": "A 20 KB language detector for 43 languages, including 22 under-served ones, with an optional 100 KB version. Offline, no dependencies.",
+  "description": "Language detection in 20 KB, by Paxmod. 43 languages, including 22 under-served ones. Works offline, no dependencies.",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",
@@ -27,19 +27,26 @@
     "test": "node --test test/*.test.js"
   },
   "keywords": [
-    "language",
-    "detection",
+    "language-detection",
+    "language-identification",
     "langid",
+    "chat",
     "tiny",
     "offline",
+    "browser",
     "african-languages",
-    "low-resource"
+    "low-resource",
+    "paxmod"
   ],
   "license": "Apache-2.0",
-  "author": "paxmod (https://www.paxmod.com)",
-  "homepage": "https://github.com/paxmod/langpebble#readme",
+  "author": "Paxmod (https://www.paxmod.com)",
+  "homepage": "https://paxmod.github.io/langpebble/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/paxmod/langpebble.git"
+  },
+  "bugs": "https://github.com/paxmod/langpebble/issues",
+  "publishConfig": {
+    "access": "public"
   }
 }
